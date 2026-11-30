@@ -9,11 +9,11 @@
 [![Stars](https://img.shields.io/github/stars/landedjobs/awesome-ai-native-jobs?style=social)](https://github.com/landedjobs/awesome-ai-native-jobs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6C2BD9.svg)](LICENSE)
 [![Job lists](https://img.shields.io/badge/job_lists-refreshed_every_2_days-00A86B)](#the-full-family)
-[![Visit Landed](https://img.shields.io/badge/Visit-Landed-6C2BD9?logo=rocket&logoColor=white)](https://go.landed.jobs/1f9t00o)
+[![Visit Landed](https://img.shields.io/badge/Visit-Landed-6C2BD9?logo=rocket&logoColor=white)](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-awesome-ai-native-jobs&landed_link_id=lnk_74c2cf3c-ad92-4cfe-b2ac-f97daede71cd)
 
 **A curated map of the new generation of AI-native jobs:** the roles, skills, interview prep, and projects to land them.
 
-*Maintained by [landed](https://go.landed.jobs/1f9t00o): daily job matches, application drafts with Enzo, and mock-interview prep.*
+*Maintained by [landed](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-awesome-ai-native-jobs&landed_link_id=lnk_74c2cf3c-ad92-4cfe-b2ac-f97daede71cd): daily job matches, application drafts with Enzo, and mock-interview prep.*
 
 </div>
 
@@ -90,7 +90,7 @@ The engineer who owns product *and* builds the AI features. Prompts, evals, and 
 
 ## The full family
 
-> Every open-source repo we maintain: live job lists, interview prep, roadmaps, and tools. **[Get fresh AI-native roles matched to you daily on Landed →](https://go.landed.jobs/1f9t00o)**
+> Every open-source repo we maintain: live job lists, interview prep, roadmaps, and tools. **[Get fresh AI-native roles matched to you daily on Landed →](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-awesome-ai-native-jobs&landed_link_id=lnk_74c2cf3c-ad92-4cfe-b2ac-f97daede71cd)**
 
 <!-- FAMILY:START -->
 
@@ -124,7 +124,7 @@ Each list shows up to 300 open roles from the last 90 days, the same number as i
 | 🟧 [YC Startup](https://github.com/landedjobs/yc-startup-jobs) | roles at YC startups, newest batches first | 300 |
 | 🇮🇳 [India Tech](https://github.com/landedjobs/india-tech-jobs) | software, AI, data, product, and design roles in India | 300 |
 
-[Get roles like these matched to you on landed →](https://go.landed.jobs/1f9t00o)
+[Get roles like these matched to you on landed →](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-awesome-ai-native-jobs&landed_link_id=lnk_74c2cf3c-ad92-4cfe-b2ac-f97daede71cd)
 
 <!-- JOB-LISTS:END -->
 
@@ -196,8 +196,8 @@ PRs and issues welcome: add roles, questions, projects, or resources. See [CONTR
 
 ### Stop spraying. Get **matched**, get **prepped**, get **Landed**.
 
-[![Get Started](https://img.shields.io/badge/Get%20Started%20Free-→-6C2BD9?style=for-the-badge)](https://go.landed.jobs/1f9t00o)
+[![Get Started](https://img.shields.io/badge/Get%20Started%20Free-→-6C2BD9?style=for-the-badge)](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-awesome-ai-native-jobs&landed_link_id=lnk_74c2cf3c-ad92-4cfe-b2ac-f97daede71cd)
 
-<sub>Maintained by [Landed](https://go.landed.jobs/1f9t00o) · Market-wide claims require a dated, defined external source.</sub>
+<sub>Maintained by [Landed](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-awesome-ai-native-jobs&landed_link_id=lnk_74c2cf3c-ad92-4cfe-b2ac-f97daede71cd) · Market-wide claims require a dated, defined external source.</sub>
 
 </div>
