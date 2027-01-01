@@ -158,6 +158,7 @@ Each list shows up to 300 open roles from the last 90 days, the same number as i
 - 🧰 [Landed MCP Server](https://github.com/landedjobs/landed-mcp): search jobs, prep applications, and study from any MCP client
 - 🔍 [Awesome AI Job Search Tools](https://github.com/landedjobs/awesome-ai-job-search-tools): 106 tools for auto-apply, resume tailoring, ATS checks and interview practice
 - 🧰 [Present of AI MCP Server](https://presentofai.com/mcp): search a sourced dataset of AI companies and AI job postings (funding stage, sector, country) from any MCP client
+- 🔍 [AgentJobs](https://agent-jobs.pages.dev/) — free for job seekers to discover AI-agent and AI engineering roles, filter by specialty and location, and follow direct employer application links.
 
 <!-- FAMILY:END -->
 
